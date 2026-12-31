@@ -81,6 +81,8 @@ Unlicense (Public Domain)
 
 ## Example
 
+see `Example.cs`.
+
 ```bash
 dotnet run Example.cs
 ```
