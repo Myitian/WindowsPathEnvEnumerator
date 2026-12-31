@@ -1,6 +1,6 @@
 # WindowsPathEnvEnumerator
 
-A utility class for enumerating individual paths within the Windows `PATH` environment variable. It correctly handles quotation marks and various edge cases, mirroring the behavior of the environment variable editor built into Windows.
+A utility class for enumerating individual paths within the Windows `PATH` environment variable. It correctly handles quotation marks and various edge cases, mirroring the behavior of the environment variable editor and `cmd` built into Windows.
 
 In the Windows `PATH` environment variable editor GUI, if a path contains a semicolon (`;`), the system automatically encloses that entry in quotation marks when saving it to the environment variable. Unfortunately, most software handles `PATH` values ​​containing quotation marks poorly; such paths often go unrecognized because many applications simply split the string by semicolons. For instance, `cmd` can process these paths correctly, whereas PowerShell cannot.
 
